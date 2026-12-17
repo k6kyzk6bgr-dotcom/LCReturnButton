@@ -1,1 +1,63 @@
-IyBMQ1JldHVybkJ1dHRvbiDigJQgTGl2ZUNvbnRhaW5lciDov5Tlm57mjInpkq7mj5Lku7bvvIh2MS4z77yJCgrlnKggTEMg6YeM5omT5byA55qE5a6iIEFwcCDpobbpg6jvvIzmmL7npLrkuIDkuKrljYrpgI/mmI7lnIblvaLov5Tlm57mjInpkq7vvIjvo7/vvInjgIIKCiMjIOeKtuaAgQoKLSAqKuWujOaVtOaMiemSrioq77ya6L+bIEFwcCDlhYjmmL7npLogNTJweCDljYrpgI/mmI7lnIbpkq7vvIzkuK3pl7TmmK8g76O/77yM54K55LiA5LiL6L+U5ZueIExDCi0gKiozIOenkuWQjioq77ya5ZC46ZmE5Yiw5bGP5bmV6L6557yY77yM5Y+Y5oiQ5LiA5p2hIDI0w5c2NCDnmoTlsI/lvq7nj6DvvIjkuK3pl7TmnInkuKrlsI8g76O/77yJ77yM54K55LiA5LiL6L+U5ZueIExDCi0gKirlho3ov4cgNSDnp5IqKu+8muW9u+W6lemakOiXj++8jOWPqueVmeS4gOS4qiAzMMOXOTYg55qE6L6557yY54Ot5Yy6Ci0gKirngrnng63ljLoqKu+8muW+ruePoOmHjeaWsOWHuueOsO+8myoq5YaN54K55b6u54+gKirvvJrov5Tlm54gTEMKLSAqKumVv+aMie+8iDAuMzUg56eS77yJ5ouW5YqoKirvvJrmnb7miYvlkLjpmYTliLDmnIDov5HovrnnvJjvvIzkvY3nva7kvJrorrDkvY/vvIzkuIvmrKHov5vku7vkvZXlrqIgQXBwIOmDvei/mOaYr+i/meS4quS9jee9rgoKIyMg5L2N572uCgotIOm7mOiupOWIneWni+S9jee9ru+8muWPs+S+p+OAgeWxj+W5lemrmOW6pue6piAzOCUg5aSE77yI5beu5LiN5aSa55S15rqQ6ZSu55qE6auY5bqm77yJCi0g6ZW/5oyJ5ouW5Yqo5LiA5qyh5LmL5ZCO77yM5L2N572u5bCx5Zu65a6a5Zyo5L2g5ouW55qE5Zyw5pa577yM5LiN5Lya5YaN5Zue5Yiw5Lit6Ze0CgojIyB2MS4xIOaUueS6huS7gOS5iO+8iHYxLjAg55qEIGJ1Z++8iQoKLSDngrnov5Tlm57lkI4gQXBwIOWNoeatu++8mnYxLjAg6Ieq5bex5bu65LqG5LiA5Liq54us56uLIFVJV2luZG9377yM5ZyoIGlPUyAyNi8yNyDnmoQgU2NlbmUg5p625p6E5LiL5Lya5oqiIGtleVdpbmRvd++8m+iAjOS4lOi/lOWbnuWQjuiHquW3sSBraWxsIOi/m+eoi++8jOWSjCBMQyDoh6rlt7HnmoTmnYDov5vnqIvmiqLot5HjgIJ2MS4xIOeFpyBMQ0Zsb2F0aW5nTWVudSAvIExDU3dpdGNoZXIg55qE5YGa5rOV77yM5LiN5bu66Ieq5bex55qE56qX5Y+j77yM55u05o6l5oyC5Yiw5a6iIEFwcCDoh6rlt7HnmoQga2V5V2luZG93IOmhtuWxgu+8jOS4jeaKoiBrZXlXaW5kb3fjgIIKLSDov5Tlm57mlrnms5XvvJp2MS4wIOaYr+WIoOaOiSBgc2VsZWN0ZWRg77ybdjEuMSDnhacgTENGbG9hdGluZ01lbnUg55qE5YGa5rOV77yM5oqKIGBzZWxlY3RlZGAg5YaZ5oiQIGBAInVpImDvvIzlho3osIMgYExDU2hhcmVkVXRpbHMgbGF1bmNoVG9HdWVzdEFwcFdpdGhDbGFzc2ljTW9kZTowYO+8jOeUsSBMQyDoh6rlt7HlnKggRnJvbnRCb2FyZCDmiZPlvIDlrozmiJDlkI7mnYDov5vnqIvvvIzlj6rnlZkgMi41IOenkuWFnOW6leOAggotIOacieS6myBBcHAg5LiN5pi+56S677yadjEuMCDlj6rlnKjlkK/liqjlkI7mjILkuIDmrKHvvJt2MS4xIOavjyAxLjUg56eS5qOA5p+l5LiA5qyh77yMa2V5V2luZG93IOWPmOS6huWwsemHjeaWsOaMguS4iuWOu+e9rumhtu+8m+WkmuS7u+WKoeWtkOi/m+eoi++8iExpdmVQcm9jZXNz77yJ6YeM5Lmf5Lya5pi+56S644CCCgojIyDlronoo4XvvIhMQyAzLjgueO+8jOe7j+WFuOWNleS7u+WKoeaooeW8j++8iQoKMS4g5LiL6L29IGBMQ1JldHVybkJ1dHRvbi5keWxpYmAKMi4g5omT5byAICoqTGl2ZUNvbnRhaW5lciDihpIgVHdlYWtz77yI5qih5Z2X77yJ4oaSIOWFqOWxgOagueebruW9lSDihpIgSW1wb3J0IFR3ZWFrKirvvIzlr7zlhaXov5nkuKogZHlsaWIKMy4g54K5IFR3ZWFrcyDpobXlj7PkuIrop5LnmoQqKuetvuWQjeaMiemSrioq77yM55So5b2T5YmN6K+B5Lmm6YeN562+CjQuIOmHjeaWsOaJk+W8gCBMQyDph4znmoTlrqIgQXBw77yMMC42IOenkuWQjuaMiemSruWHuueOsOWcqOWxj+W5leWPs+S+p+S4remXtOWBj+S4igoK5rOo5oSP77yaKirkuI3opoEqKuW8gCBMQyDorr7nva7ph4znmoTjgIxMb2FkIFR3ZWFrcyB0byBMaXZlQ29udGFpbmVyIEl0c2VsZuOAje+8jOi/meS4quaPkuS7tuWPquazqOWFpeWuoiBBcHDjgIIKCiMjIOaUueWPguaVsAoK5pS5IGBMQ1JldHVybkJ1dHRvbi5tYCDpobbpg6jnmoTkuInkuKrmlbDvvIzph43mlrDnvJbor5HljbPlj6/vvJoKCi0gYGtBdXRvSGlkZVNlY29uZHMgPSAzLjBg77ya5Yeg56eS5ZCO6Ieq5Yqo6ZqQ6JePCi0gYGtCdXR0b25BbHBoYSA9IDAuNjVg77ya5oyJ6ZKu6YCP5piO5bqm77yM6LaK5bCP6LaK6YCP5piOCi0gYGtIb3RzcG90QWxwaGEgPSAwLjAyYO+8mumakOiXj+WQjueDreWMuumAj+aYjuW6pu+8jOWIq+iuvuaIkCAw77yM5ZCm5YiZIGlPUyDkuI3lho3mjqXmlLbngrnlh7sKCiMjIOe8luivkQoKbWFjT1MgKyBYY29kZe+8mgoKYGBgc2gKY2htb2QgK3ggYnVpbGQuc2ggJiYgLi9idWlsZC5zaApgYGAKCuS6p+eJqe+8mmBMQ1JldHVybkJ1dHRvbi5keWxpYmDvvIhhcm02NO+8iQoK5Lmf5Y+v5Lul55SoIEdpdEh1YiBBY3Rpb25zIOe8luivke+8muaOqOmAgSBgdipgIOagh+etvuaIluaJi+WKqOinpuWPke+8jOS6p+eJqeWcqCBBY3Rpb25zIOeahCBBcnRpZmFjdCAvIFJlbGVhc2Ug6YeM44CCCgojIyDlsYDpmZAKCi0g5Y+q5Zyo57uP5YW45Y2V5Lu75Yqh5qih5byP5LiL5rWL6K+VIC8g6K6+6K6h77yM5aSa5Lu75Yqh5qih5byP5LiL5LiN5L+d6K+B44CCCi0g6L+U5Zue5pe25Lya57uT5p2f5b2T5YmN5a6iIEFwcO+8iOWSjCBMQyDmnKzouqvliIflupTnlKjnmoTooYzkuLrkuIDmoLfvvInvvIzmnKrkv53lrZjnmoTlhoXlrrnlhYjkv53lrZjlpb3jgIIKLSDmnoHlsJHmlbDlhajlsY/muLjmiI8gLyDop4bpopEgQXBwIOWPr+iDveS8muebluS9j+aCrOa1rueql+OAggoKIyMg6Ie06LCiCgrov5Tlm57lrr/kuLvnmoTmtYHnqIvlj4LogIPkuoblvIDmupDpobnnm64gW0xDU3dpdGNoZXJdKGh0dHBzOi8vZ2l0aHViLmNvbS9vaWx5Y24vTENTd2l0Y2hlcinvvIhNSVQgTGljZW5zZe+8ie+8muWFiOa4heaOiSBMQyDnmoTlkK/liqjpgInmi6nvvIzlho3osIMgYExDU2hhcmVkVXRpbHMgbGF1bmNoVG9HdWVzdEFwcFdpdGhDbGFzc2ljTW9kZTpg77yM5YWc5bqV55SoIGBsaXZlY29udGFpbmVyOi8vbGl2ZWNvbnRhaW5lci1yZWxhdW5jaGDjgIIK
+# LCReturnButton — LiveContainer 返回按钮插件（v1.4）
+
+在 LC 里打开的客 App 顶部，显示一个半透明圆形返回按钮（）。
+
+## 状态
+
+- **完整按钮**：进 App 先显示 52px 半透明圆钮，中间是 ，点一下返回 LC
+- **3 秒后**：吸附到屏幕边缘，变成一条 24×64 的小微珠（中间有个小 ），点一下返回 LC
+- **再过 5 秒**：彻底隐藏，只留一个 30×96 的边缘热区
+- **点热区**：微珠重新出现；**再点微珠**：返回 LC
+- **长按（0.35 秒）拖动**：松手吸附到最近边缘，位置会记住，下次进任何客 App 都还是这个位置
+
+## 位置
+
+- 默认初始位置：右侧、屏幕高度约 38% 处（差不多电源键的高度）
+- 长按拖动一次之后，位置就固定在你拖的地方，不会再回到中间
+
+## v1.1 改了什么（v1.0 的 bug）
+
+- 点返回后 App 卡死：v1.0 自己建了一个独立 UIWindow，在 iOS 26/27 的 Scene 架构下会抢 keyWindow；而且返回后自己 kill 进程，和 LC 自己的杀进程抢跑。v1.1 照 LCFloatingMenu / LCSwitcher 的做法，不建自己的窗口，直接挂到客 App 自己的 keyWindow 顶层，不抢 keyWindow。
+- 返回方法：v1.0 是删掉 `selected`；v1.1 照 LCFloatingMenu 的做法，把 `selected` 写成 `@"ui"`，再调 `LCSharedUtils launchToGuestAppWithClassicMode:0`，由 LC 自己在 FrontBoard 打开完成后杀进程，只留 2.5 秒兜底。
+- 有些 App 不显示：v1.0 只在启动后挂一次；v1.1 每 1.5 秒检查一次，keyWindow 变了就重新挂上去置顶；多任务子进程（LiveProcess）里也会显示。
+
+## 安装（LC 3.8.x，经典单任务模式）
+
+1. 下载 `LCReturnButton.dylib`
+2. 打开 **LiveContainer → Tweaks（模块）→ 全局根目录 → Import Tweak**，导入这个 dylib
+3. 点 Tweaks 页右上角的**签名按钮**，用当前证书重签
+4. 重新打开 LC 里的客 App，0.6 秒后按钮出现在屏幕右侧中间偏上
+
+v1.4：**打开** LC 设置里的「Load Tweaks to LiveContainer Itself / 向 LiveContainer 加载模块」。
+插件会在 LC 本体里把自己登记到预加载列表，客 App 开「不注入 TweakLoader / 不加载 TweakLoader」
+过注入检测时，返回按钮仍然可用。装好后先回 LC 主页停几秒再打开客 App。
+
+## 改参数
+
+改 `LCReturnButton.m` 顶部的三个数，重新编译即可：
+
+- `kAutoHideSeconds = 3.0`：几秒后自动隐藏
+- `kButtonAlpha = 0.65`：按钮透明度，越小越透明
+- `kHotspotAlpha = 0.02`：隐藏后热区透明度，别设成 0，否则 iOS 不再接收点击
+
+## 编译
+
+macOS + Xcode：
+
+```sh
+chmod +x build.sh && ./build.sh
+```
+
+产物：`LCReturnButton.dylib`（arm64）
+
+也可以用 GitHub Actions 编译：推送 `v*` 标签或手动触发，产物在 Actions 的 Artifact / Release 里。
+
+## 局限
+
+- 只在经典单任务模式下测试 / 设计，多任务模式下不保证。
+- 返回时会结束当前客 App（和 LC 本身切应用的行为一样），未保存的内容先保存好。
+- 极少数全屏游戏 / 视频 App 可能会盖住悬浮窗。
+
+## 致谢
+
+返回宿主的流程参考了开源项目 [LCSwitcher](https://github.com/oilycn/LCSwitcher)（MIT License）：先清掉 LC 的启动选择，再调 `LCSharedUtils launchToGuestAppWithClassicMode:`，兜底用 `livecontainer://livecontainer-relaunch`。
